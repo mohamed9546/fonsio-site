@@ -13,9 +13,9 @@
 <main>
 <article class="prose">
 <h1 id="privacy-policy">Privacy policy</h1>
-<p>Last updated: 14 December 2026</p>
+<p>Last updated: 16 December 2026</p>
 <h2 id="who-we-are">Who we are</h2>
-<p>Fonsio is made by Mohamed Abdalla, a pharmacist qualified in Egypt (not registered in the UK). Contact: <a href="mailto:privacy@fonsio.app">privacy@fonsio.app</a>.</p>
+<p>Fonsio is made by Mohamed Abdalla, a pharmacy graduate qualified in Egypt (MSc Clinical Pharmacology, not registered with the GPhC or PSI). Contact: <a href="mailto:privacy@fonsio.app">privacy@fonsio.app</a>.</p>
 <h2 id="the-short-version">The short version</h2>
 <p>Fonsio has no accounts and no analytics. Your dietary choices, the people you check for, your language, your saved medicines and your recent searches stay on your phone. Fonsio's own code does not send them anywhere. The free version shows general ads from Google (removed by Fonsio Plus), payments go through Google Play, and Scan a pack and Read a leaflet use Google ML Kit.</p>
 <h2 id="what-stays-on-your-phone">What stays on your phone</h2>
@@ -61,11 +61,12 @@
 <ul>
 <li><strong>Show your GP / pharmacist, Before your appointment, then Share.</strong> The app opens your phone's share menu with a text or picture of the card. It lists the ingredients you check for, but not your profile names or family names. Nothing is sent unless you pick an app and send it. What happens next depends on the app you choose.</li>
 <li><strong>Report an error / Request a medicine.</strong> The app opens your email app with a draft to <a href="mailto:support@fonsio.app">support@fonsio.app</a> containing only the medicine's id (or what you typed in the request box) and the app version. It does not include your dietary choices, family names, your saved medicines or your language. You can read and change the draft before sending. If you send it, we receive your email address and what you wrote, and we use them only to check and fix the entry. We delete these emails within 12 months.</li>
+<li><strong>Send us the company's reply.</strong> If a manufacturer answers a question you asked them, you can forward their reply to <a href="mailto:support@fonsio.app">support@fonsio.app</a> from the medicine page. The draft holds only the medicine's id and the app version; you choose what to paste or forward, and you can remove your name first. We check the reply before anything in Fonsio changes. The app then shows the company's answer and its date, never your name, your email address or anything else about you. We delete these emails within 12 months.</li>
 <li><strong>Move to a new phone (Export / Import).</strong> When you choose Export data in Settings, Fonsio warns you that the file includes your dietary choices, family names and saved medicines, then creates a <code>fonsio-backup.json</code> file and opens your phone's share menu. The file also holds your language, appearance, country and whether App lock is on. Nothing leaves your phone unless you pick an app and send or save the file yourself. Import reads a backup file you pick on your phone; it turns App lock on only after your phone confirms you can unlock it, and you can undo an import straight after.</li>
 </ul>
 <h2 id="ads-free-version">Ads (free version)</h2>
-<p>The free version shows general banner ads from Google AdMob on Home, My medicines and How we check (never on medicine answers, search results or cards). Fonsio never sends your dietary choices, family names, saved medicines or searches to Google AdMob, and ad requests carry no keywords or content URLs. Sensitive categories such as alcohol, gambling, dating, medicine, food and religion are blocked in the AdMob console.</p>
-<p>Before ads load in the UK and EU, Google's consent screen asks for your preference. Depending on your choice, Google may use your phone's advertising ID and device information to serve and measure ads. You can review or change your ad consent at any time under <strong>Privacy choices</strong> in Settings. Upgrading to <strong>Fonsio Plus</strong> removes ads.</p>
+<p>The free version shows general, non-personalised banner ads from Google AdMob on Home, My medicines and How we check (never on medicine answers, search results or cards). Fonsio asks Google for non-personalised ads only, so ads are not chosen from a profile of your interests. Fonsio never sends your dietary choices, family names, saved medicines or searches to Google AdMob, and ad requests carry no keywords or content URLs. Sensitive categories such as alcohol, gambling, dating, medicine, food and religion are blocked in the AdMob console.</p>
+<p>Before ads load in the UK and EU, Google's consent screen asks for your preference. Depending on your choice, Google may still use your phone's advertising ID and device information to limit how often an ad is shown, measure ads and prevent fraud. You can review or change your ad consent at any time under <strong>Privacy choices</strong> in Settings. Upgrading to <strong>Fonsio Plus</strong> removes ads.</p>
 <h2 id="payments-fonsio-plus-and-support-fonsio">Payments (Fonsio Plus and Support Fonsio)</h2>
 <p>Subscriptions (Fonsio Plus) and optional tips (Support Fonsio) are handled by Google Play Billing. Fonsio does not receive or store your card or bank details. It keeps only a local flag on your phone showing whether Fonsio Plus is active.</p>
 <h2 id="scanning-a-pack">Scanning a pack</h2>
@@ -73,6 +74,8 @@
 <p>ML Kit may contact Google to get updates, and it sends Google statistics about how the barcode reader performs and is used. These do not include your dietary choices, the people you check for, your saved medicines or the medicines you look up.</p>
 <h2 id="reading-a-leaflet">Reading a leaflet</h2>
 <p>Read a leaflet uses the camera, or a photo you choose, to read the words on a patient leaflet. The words are read on your phone by Google ML Kit text recognition. A photo taken in Fonsio is deleted as soon as its words are read, and a photo you choose is not changed or copied anywhere. Fonsio compares the words with its own list of ingredient names on your phone; the words and the results are not stored or sent. As with Scan a pack, ML Kit may contact Google for updates and send Google statistics about how the text reader performs and is used, which do not include the leaflet's words or anything about you.</p>
+<h2 id="medicine-list-updates">Medicine list updates</h2>
+<p>When you tap <strong>Check for list updates</strong> in Settings, Fonsio fetches a static manifest and, if a newer list is available, downloads the updated medicine database from <code>https://fonsio.app/db/</code>. Fonsio verifies the file's SHA-256 checksum and schema version before replacing the copy on your phone. The request sends no dietary choices, family names, saved medicines, searches or account identifiers.</p>
 <h2 id="what-we-do-not-do">What we do not do</h2>
 <ul>
 <li>No account or sign-in.</li>
@@ -85,9 +88,9 @@
 <h2 id="your-rights">Your rights</h2>
 <p>We hold no personal data about you unless you email us. If you do, you can ask us to see or delete your emails by writing to <a href="mailto:privacy@fonsio.app">privacy@fonsio.app</a>. If you are unhappy with how we handle your data, you can complain to the Information Commissioner's Office in the UK (ico.org.uk) or the Data Protection Commission in Ireland (dataprotection.ie).</p>
 <h2 id="changes">Changes</h2>
-<p>If a future version adds a feature that downloads medicine list updates over the internet, we will update this policy first and say exactly what is sent. A list download would not include your choices or saved medicines.</p>
+<p>If a future version changes what leaves your phone, we will update this policy first and say exactly what is sent.</p>
 </article>
 </main>
-<footer><p>© 2026 Fonsio · <a href="/privacy">Privacy policy</a> · <a href="mailto:support@fonsio.app">support@fonsio.app</a></p></footer>
+<footer><p>© 2026 Fonsio · <a href="/dispensary/">Dispensary lookup</a> · <a href="/privacy">Privacy policy</a> · <a href="mailto:support@fonsio.app">support@fonsio.app</a></p></footer>
 </body>
 </html>
