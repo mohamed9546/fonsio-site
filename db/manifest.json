@@ -1,9 +1,10 @@
 {
-  "built_at": "2026-12-17T21:30:54.191968Z",
+  "built_at": "2026-12-18T08:55:08.112500Z",
   "product_count": 102,
   "schema_version": 5,
   "fact_flags_version": 2,
   "search_text_version": 2,
   "file": "medicines.db",
-  "sha256": "3b9d0b87a44149d300a8128d0967983d5e980a462bb892ffea5a7909febe67fb"
+  "sha256": "4ee2ff105d13e04579a87113582c8332c68e8194c8240221186c70b811117083",
+  "content_sha256": "71936cf222937744e1cf440349947b6e3d1f9652ff7b87b6edf9e1e6bb957fd6"
 }
