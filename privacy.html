@@ -13,7 +13,7 @@
 <main>
 <article class="prose">
 <h1 id="privacy-policy">Privacy policy</h1>
-<p>Last updated: 16 December 2026</p>
+<p>Last updated: 28 December 2026</p>
 <h2 id="who-we-are">Who we are</h2>
 <p>Fonsio is made by Mohamed Abdalla, a pharmacy graduate qualified in Egypt (MSc Clinical Pharmacology, not registered with the GPhC or PSI). Contact: <a href="mailto:privacy@fonsio.app">privacy@fonsio.app</a>.</p>
 <h2 id="the-short-version">The short version</h2>
@@ -39,9 +39,14 @@
 <td>Files in the app's private storage</td>
 </tr>
 <tr>
-<td>My medicines (the medicines you save) and recent searches</td>
+<td>My medicines (the medicines you save, and which of the people you check for each one is for) and recent searches</td>
 <td>So you can find them again</td>
 <td>Files in the app's private storage</td>
+</tr>
+<tr>
+<td>Whether the weekly list check is on, and when it last ran</td>
+<td>To check no more than once a week</td>
+<td>A file in the app's private storage</td>
 </tr>
 <tr>
 <td>Whether Fonsio Plus is active on this device</td>
@@ -72,10 +77,15 @@
 <h2 id="scanning-a-pack">Scanning a pack</h2>
 <p>The camera is on only while the Scan a pack screen is open. The barcode is read on your phone by Google ML Kit. Fonsio does not store or send the camera picture; it uses only the barcode number to look up the medicine in the list on your phone.</p>
 <p>ML Kit may contact Google to get updates, and it sends Google statistics about how the barcode reader performs and is used. These do not include your dietary choices, the people you check for, your saved medicines or the medicines you look up.</p>
-<h2 id="reading-a-leaflet">Reading a leaflet</h2>
-<p>Read a leaflet uses the camera, or a photo you choose, to read the words on a patient leaflet. The words are read on your phone by Google ML Kit text recognition. A photo taken in Fonsio is deleted as soon as its words are read, and a photo you choose is not changed or copied anywhere. Fonsio compares the words with its own list of ingredient names on your phone; the words and the results are not stored or sent. As with Scan a pack, ML Kit may contact Google for updates and send Google statistics about how the text reader performs and is used, which do not include the leaflet's words or anything about you.</p>
+<h2 id="reading-a-leaflet-box-or-shared-photo">Reading a leaflet, box or shared photo</h2>
+<p>Read a leaflet uses the camera, a photo you choose, or a screenshot or photo you share into Fonsio from another app (<code>ACTION_SEND</code> <code>image/*</code>, such as a repeat prescription screenshot) to read medicine names and ingredient words. The image is read strictly on your phone by Google ML Kit text recognition. A photo taken in Fonsio, or the temporary copy created when you share or import a screenshot or photo, is deleted immediately once its text is read; the original photo on your phone is not changed or uploaded anywhere. Fonsio compares the words with its own list of medicine and ingredient names on your phone; the words and the results are not stored or sent. As with Scan a pack, ML Kit may contact Google for updates and send Google statistics about how the text reader performs and is used, which do not include the leaflet's or prescription's words or anything about you.</p>
+<h2 id="offline-voice-search-optional-microphone-permission">Offline voice search (optional microphone permission)</h2>
+<p>Fonsio requests the optional microphone permission (<code>RECORD_AUDIO</code>) only if you tap the voice search button in Search. It uses Android's strictly on-device offline speech recognition (<code>SpeechRecognizer.createOnDeviceSpeechRecognizer</code>). Your audio is never sent off your phone, and Fonsio never falls back to cloud speech recognition: if on-device offline speech recognition is unavailable on your phone, the voice search feature does not run.</p>
 <h2 id="medicine-list-updates">Medicine list updates</h2>
-<p>When you tap <strong>Check for list updates</strong> in Settings, Fonsio fetches a static manifest and, if a newer list is available, downloads the updated medicine database from <code>https://fonsio.app/db/</code>. Fonsio verifies the file's SHA-256 checksum and schema version before replacing the copy on your phone. The request sends no dietary choices, family names, saved medicines, searches or account identifiers.</p>
+<p>Once a week, when you open the app after finishing the first setup, Fonsio looks at <code>https://fonsio.app/db/</code> for a newer medicine list and downloads it if there is one. You can turn this off with <strong>Check for list updates weekly</strong> in Settings, and check whenever you like with <strong>Check for list updates</strong>. Fonsio verifies the file's SHA-256 checksum and schema version before replacing the copy on your phone.</p>
+<p>The request sends no dietary choices, family names, saved medicines, searches or identifiers. It is the same request for everyone. As with any website, our website host, GitHub Pages, sees the IP address the request comes from.</p>
+<h2 id="our-website">Our website</h2>
+<p>Medicine pages on fonsio.app use no cookies, no analytics and no scripts from other sites. GitHub Pages hosts the site and sees your IP address, as any web host does.</p>
 <h2 id="what-we-do-not-do">What we do not do</h2>
 <ul>
 <li>No account or sign-in.</li>
@@ -91,6 +101,8 @@
 <p>If a future version changes what leaves your phone, we will update this policy first and say exactly what is sent.</p>
 </article>
 </main>
-<footer><p>© 2026 Fonsio · <a href="/dispensary/">Dispensary lookup</a> · <a href="/privacy">Privacy policy</a> · <a href="mailto:support@fonsio.app">support@fonsio.app</a></p></footer>
+<footer>
+  <p>© 2026 Fonsio · <a href="/dispensary/">Dispensary lookup</a> · <a href="/privacy">Privacy policy</a> · <a href="mailto:support@fonsio.app">support@fonsio.app</a></p>
+</footer>
 </body>
 </html>
